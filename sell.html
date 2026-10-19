@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Items - CampusMart</title>
+</head>
+<body>
+    <header>
+            <nav aria-label="Main Navigation">
+                <a href="index.html">CampusMart</a>
+            </nav>
+            
+    <h1 style="text-align: center; ">Sell Items on CampusMart</h1>
+    <p style="text-align: center; ">List your items for sale and connect with other students!</p>    
+
+    </header>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+       
+        <label for="itemName">Item Name:</label>
+        <input type="text" id="itemName" name="itemName" pattern=".*[a-zA-Z].*" minlength="5" maxlength="100" required><br><br>
+
+        <label for="itemDescription">Item Description:</label>
+        <textarea id="itemDescription" name="itemDescription" required></textarea><br><br>
+
+        <label for="itemPrice">Item Price (PKR):</label>
+        <input type="number" id="itemPrice" name="itemPrice" min="50" required><br><br>
+
+
+<fieldset>
+    <legend>Item type</legend>
+<label><input type="radio" name="itemType" value="Electronics" required > Electronics</label>
+<label><input type="radio" name="itemType" value="Textbooks" > Textbooks</label>
+<label><input type="radio" name="itemType" value="Furniture" > Furniture</label>
+<label><input type="radio" name="itemType" value="Clothing" > Clothing</label>
+<label><input type="radio" name="itemType" value="Other" > Other</label>
+    </fieldset><br><br>
+
+<fieldset>
+  <legend>Condition</legend>
+  <label><input type="radio" name="condition" value="NEW" required > New</label>
+  <label><input type="radio" name="condition" value="LIKE_NEW" > Like new</label>
+  <label><input type="radio" name="condition" value="GOOD" > Good</label>
+  <label><input type="radio" name="condition" value="FAIR" > Fair</label>
+</fieldset><br><br>
+
+        <label for="itemImage">Upload Item Image:</label>
+        <input type="file" id="itemImage" name="itemImage" accept="image/*" required><br><br>
+
+        <label>
+            <input type="checkbox" id="terms" name="terms" required>
+            I hereby confirm that this item is mine to sell (otherwise I am solely responsible)
+        </label><br><br>
+
+        <label>
+            <input type="checkbox" id="featuredListing" name="featuredListing">
+            I would like to feature this listing for an additional 500 PKR
+        </label><br><br>
+
+        <label>
+            <input type="submit" value="Submit">
+        </label>
+
+<details>
+  <summary>Terms and Conditions</summary>
+    <p>By submitting this form, you agree to the following terms and conditions:</p>
+    <ul>
+        <li>You are the rightful owner of the item being sold.</li>
+        <li>The information provided is accurate and complete.</li>
+        <li>You will not sell any prohibited items.</li>
+    </ul>
+
+    </form><br><br>
+
+        <table>
+            <caption>Standard rate for selling an item</caption>
+            <tr>
+                <td scope="col">Standard listing Rate</td>
+                <td scope="col">FREE</td>
+            </tr>
+            <tr>
+                <td scope="row">Featured listing Rate</td>
+                <td scope="row">500 PKR</td>
+            </tr>
+        </table>
+<summary>Note: Featured listings will be displayed prominently on the homepage for 7 days.</summary>
+
+</body>
+</html>
