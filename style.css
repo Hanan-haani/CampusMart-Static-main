@@ -1,6 +1,7 @@
 
 h1 {
-    font-size: Roboto(2rem, 5vw, 3.5rem); 
+  font-style: normal;
+    font-size: Ubuntu(2rem, 5vw, 3.5rem); 
     color: blue;
    
     letter-spacing: 0.02em;
@@ -30,6 +31,7 @@ text-decoration: none;
 .nav-links
 {
     display: flex;
+    flex-direction: column;
     gap: 1.25rem;
     align-items: center;
     list-style-type: square;
@@ -44,15 +46,43 @@ text-decoration: none;
 .nav-links a:hover
 {
     color: blueviolet;
-    font-size: 2rem ;
+    font-size: 15px
 
 }
 .btn
 {
-    display: inline-block;
+    position: sticky;
+    justify-content: space-between, space-around;
+    flex-direction: column;
     padding: 0.5rem 1rem;
     border-radius: 0.5rem;
-    background: #726bf7;
-    color: rgb(128, 0, 107);
-    font-weight: 600;
+
+    background: #000000;
+    color: rgb(0, 30, 128);
+    font-weight: 800;
 }
+.grid
+{
+display: inline;
+grid-template-columns: repeat(auto, minmax(240px, 1lfr));
+gap: 1rem;
+}
+.hero h1
+{
+    font-size: 2rem;
+}
+@media (min-width: 768px)
+{
+    .hero h1
+    {
+        font-size: 3rem;
+    }
+    
+}
+@media (min-width: 1024px)
+    {
+     .hero 
+     {
+        padding-block: 6rem;
+     }   
+    }
