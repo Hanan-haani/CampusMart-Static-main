@@ -1,33 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about CampusMart, a student-run campus marketplace for buying and selling items." />
+  <title>About Us - CampusMart</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
 </head>
-
-
-
-
 <body>
-    
-<header>
-<a href="index.html">CampusMart</a>
-<h1 style="text-align: center; ">CampusMart - For students by a student</h1>
-<h2 style="text-align: center; ">About CampusMart</h2>
-</header>
 
-<main>
-      <p style="color:red    ">CampusMart is a student-run platform that aims to facilitate the buying and selling of items within the university community. Our mission is to create a safe and convenient marketplace for students to connect and trade goods.</p><br><br>
-<p>Want to sell your items? </p><br>
-<ol>
-    <li>Fill out the item details form <a href="sell.html">  Click here to sell your items</a></li>
-    <li>Upload a photo of your item</li>
-    <li>Set a competitive price</li>
-    <li>Submit your listing for review</li>
-</ol>
+  <header class="site-header">
+    <a href="index.html" class="logo">CampusMart</a>
 
-    </main>
+    <nav aria-label="Main Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Browse</a></li>
+        <li><a href="index.html#Latestprices">Latest prices</a></li>
+        <li><a href="about.html" aria-current="page">About Us</a></li>
+        <li><a href="index.html#Contactus">Contact Us</a></li>
+        <li><a href="sell.html" class="btn">Sell Items</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode">
+            Dark mode
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="info-section">
+      <h1>CampusMart - For students by a student</h1>
+      <h2>About CampusMart</h2>
+      <p>
+        CampusMart is a student-run platform that aims to facilitate the buying and selling of
+        items within the university community. Our mission is to create a safe and convenient
+        marketplace for students to connect and trade goods.
+      </p>
+    </section>
+
+    <section class="info-section">
+      <h2>Want to sell your items?</h2>
+      <ol class="steps-list">
+        <li>Fill out the item details form — <a href="sell.html">Click here to sell your items</a></li>
+        <li>Upload a photo of your item</li>
+        <li>Set a competitive price</li>
+        <li>Submit your listing for review</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Copyright &copy; 2026 CampusMart. All rights reserved.
+      <a href="index.html">Home</a> |
+      <a href="mailto:help@campusmart.edu">For any help contact us</a>
+    </p>
+  </footer>
 
 </body>
 </html>

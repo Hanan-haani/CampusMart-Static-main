@@ -1,97 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sell Items - CampusMart</title>
-    
-<style>
-    p {color:darkblue}
-    </style>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="List your used textbooks, calculators, or furniture for sale on CampusMart." />
+  <title>Sell Items - CampusMart</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
 </head>
-
-
 <body>
-    <header>
-            <nav aria-label="Main Navigation" >
-                <a href="index.html">CampusMart</a>
-            </nav>
-            
-    <h1 style="text-align: center; ">Sell Items on CampusMart</h1>
-    <p style="text-align: center; ">List your items for sale and connect with other students!</p>    
 
-    </header>
+  <header class="site-header">
+    <a href="index.html" class="logo">CampusMart</a>
 
-    <form action="#" method="post" enctype="multipart/form-data">
-       
-        <label for="itemName">Item Name:</label>
-        <input type="text" id="itemName" name="itemName" pattern=".*[a-zA-Z].*" minlength="5" maxlength="100" required><br><br>
+    <nav aria-label="Main Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Browse</a></li>
+        <li><a href="index.html#Latestprices">Latest prices</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="index.html#Contactus">Contact Us</a></li>
+        <li><a href="sell.html" class="btn" aria-current="page">Sell Items</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode">
+            Dark mode
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
-        <label for="itemDescription">Item Description:</label>
-        <textarea id="itemDescription" name="itemDescription" required></textarea><br><br>
+  <main class="container">
+    <h1>Sell Items on CampusMart</h1>
+    <p class="page-intro">List your items for sale and connect with other students!</p>
 
-        <label for="itemPrice">Item Price (PKR):</label>
-        <input type="number" id="itemPrice" name="itemPrice" min="50" required><br><br>
+    <form class="sell-form" action="#" method="post">
+      <div class="form-group">
+        <label for="itemName">Title (Item Name)</label>
+        <input
+          type="text"
+          id="itemName"
+          name="itemName"
+          pattern=".*[^0-9].*"
+          minlength="5"
+          maxlength="100"
+          autocomplete="off"
+          placeholder="e.g. Casio fx-83GT X Graphing Calculator"
+          required
+        />
+      </div>
 
+      <div class="price-category-grid">
+        <div class="form-group">
+          <label for="itemPrice">Item Price in Rs (PKR)</label>
+          <input
+            type="number"
+            id="itemPrice"
+            name="itemPrice"
+            min="50"
+            placeholder="e.g. 2000"
+            required
+          />
+        </div>
 
-<fieldset>
-    <legend>Item type</legend>
-<label><input type="radio" name="itemType" value="Electronics" required > Electronics</label>
-<label><input type="radio" name="itemType" value="Textbooks" > Textbooks</label>
-<label><input type="radio" name="itemType" value="Furniture" > Furniture</label>
-<label><input type="radio" name="itemType" value="Clothing" > Clothing</label>
-<label><input type="radio" name="itemType" value="Other" > Other</label>
-    </fieldset><br><br>
+        <div class="form-group">
+          <label for="itemType">Category</label>
+          <select id="itemType" name="itemType" required>
+            <option value="Books">Books</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Furniture">Furniture</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Stationery">Stationery</option>
+          </select>
+        </div>
+      </div>
 
-<fieldset>
-  <legend>Condition</legend>
-  <label><input type="radio" name="condition" value="NEW" required > New</label>
-  <label><input type="radio" name="condition" value="LIKE_NEW" > Like new</label>
-  <label><input type="radio" name="condition" value="GOOD" > Good</label>
-  <label><input type="radio" name="condition" value="FAIR" > Fair</label>
-</fieldset><br><br>
+      <fieldset class="form-group">
+        <legend>Condition</legend>
+        <div class="radio-row">
+          <label class="inline-option"><input type="radio" name="condition" value="NEW" required /> New</label>
+          <label class="inline-option"><input type="radio" name="condition" value="LIKE_NEW" /> Like new</label>
+          <label class="inline-option"><input type="radio" name="condition" value="GOOD" /> Good</label>
+          <label class="inline-option"><input type="radio" name="condition" value="FAIR" /> Fair</label>
+        </div>
+      </fieldset>
 
-        <label for="itemImage">Upload Item Image:</label>
-        <input type="file" id="itemImage" name="itemImage" accept="image/*" required><br><br>
+      <div class="form-group">
+        <label for="itemDescription">Item Description</label>
+        <textarea
+          id="itemDescription"
+          name="itemDescription"
+          rows="4"
+          minlength="20"
+          placeholder="Describe condition, edition, and included accessories (at least 20 characters)..."
+          required
+        ></textarea>
+      </div>
 
-        <label>
-            <input type="checkbox" id="terms" name="terms" required>
-            I hereby confirm that this item is mine to sell (otherwise I am solely responsible)
-        </label><br><br>
+      <div class="form-group">
+        <label for="itemImage">Upload Item Image</label>
+        <input type="file" id="itemImage" name="itemImage" accept="image/*" />
+      </div>
 
-        <label>
-            <input type="checkbox" id="featuredListing" name="featuredListing">
-            I would like to feature this listing for an additional 500 PKR
-        </label><br><br>
-
-        <label>
-            <input type="submit" value="Submit">
+      <div class="form-group">
+        <label class="inline-option" for="terms">
+          <input type="checkbox" id="terms" name="terms" required />
+          I hereby confirm that this item is mine to sell (otherwise I am solely responsible)
         </label>
+      </div>
 
-<details>
-  <summary>Terms and Conditions</summary>
-    <p>By submitting this form, you agree to the following terms and conditions:</p>
-    <ul>
+      <div class="form-group">
+        <label class="inline-option" for="featuredListing">
+          <input type="checkbox" id="featuredListing" name="featuredListing" />
+          I would like to feature this listing for an additional 500 PKR
+        </label>
+      </div>
+
+      <button type="submit" class="btn submit-btn">Publish listing</button>
+    </form>
+
+    <section class="fees-box" aria-labelledby="fees-title">
+      <h2 id="fees-title">Selling fees</h2>
+      <table class="price-table">
+        <caption>Standard rate for selling an item</caption>
+        <thead>
+          <tr>
+            <th scope="col">Listing Type</th>
+            <th scope="col">Fee</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Standard listing</td>
+            <td>Free</td>
+          </tr>
+          <tr>
+            <td>Featured listing (7 days on homepage)</td>
+            <td>Rs 500</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <details class="details-box">
+      <summary>Safety tips for meeting buyers &amp; Terms</summary>
+      <ul>
+        <li>Meet buyers in public campus spots like the library or cafeteria.</li>
         <li>You are the rightful owner of the item being sold.</li>
         <li>The information provided is accurate and complete.</li>
         <li>You will not sell any prohibited items.</li>
-    </ul>
+      </ul>
+    </details>
+  </main>
 
-    </form><br><br>
-
-        <table>
-            <caption>Standard rate for selling an item</caption>
-            <tr>
-                <td scope="col">Standard listing Rate</td>
-                <td scope="col">FREE</td>
-            </tr>
-            <tr>
-                <td scope="row">Featured listing Rate</td>
-                <td scope="row">500 PKR</td>
-            </tr>
-        </table>
-<summary>Note: Featured listings will be displayed prominently on the homepage for 7 days.</summary>
+  <footer class="site-footer">
+    <p>
+      Copyright &copy; 2026 CampusMart. All rights reserved.
+      <a href="about.html">About CampusMart</a> |
+      <a href="mailto:help@campusmart.edu">For any help contact us</a>
+    </p>
+  </footer>
 
 </body>
 </html>

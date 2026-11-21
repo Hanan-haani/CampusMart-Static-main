@@ -1,113 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title class="h1">CampusMart - For students by a student</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CampusMart - Buy and sell second-hand textbooks, calculators, and furniture with students on campus." />
+  <title>CampusMart - For students by a student</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
 </head>
-
-<link rel="stylesheet" href="style.css" />
-
-
 <body>
 
-    <header class="site-header">
-<a href="index.html" class="logo">CampusMart</a>
-        <h1 class="h1"> CampusMart</h1>
+  <header class="site-header">
+    <a href="index.html" class="logo">CampusMart</a>
 
+    <nav aria-label="Main Navigation">
+      <ul class="nav-links">
+        <li><a href="https://www.umt.edu.pk/" target="_blank" rel="noopener">UMT Website</a></li>
+        <li><a href="#Latestprices">Latest prices</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#Contactus">Contact Us</a></li>
+        <li><a href="sell.html" class="btn">Sell Items</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode">
+            Dark mode
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
-        <nav aria-label="Main Navigation" class="nav-links">
-
-            <ul>
-                <li class="btn"><a href="https://www.umt.edu.pk/">UMT Website</a></li>
-                <li class="btn"><a href="sell.html">Sell Items</a></li>
-                <li class="btn"><a href="#Latestprices">Latest prices</a></li>
-                <li class="btn"><a href="about.html">About Us</a></li>
-                <li class="btn"><a href="#Contactus">Contact Us</a></li>
-                <li class="btn"><a href="testpage.html">TestPage</a> </li>
-            </ul>
-        
-        </nav>
-
-            <p>You can buy and sell items with other students on campus. Whether you're looking for textbooks, electronics, or furniture, CampusMart is the place to find great deals.</p>
-
-    </header >
-
-    <main>
-        <section id="Aboutus">
-        <h2>About Us</h2>
-        <p>CampusMart is a student-run platform that aims to facilitate the buying and selling of items within the university community. Our mission is to create a safe and convenient marketplace for students to connect and trade goods.</p>    
-        </section>
-
-       <section id="BuyandSell">
-        <h2> Buy and Sell Items on CampusMart</h2>
-        <p>CampusMart is a student-run platform that allows students to buy and sell items within the university community. Our mission is to create a safe and convenient marketplace for students to connect and trade goods.</p> 
-        <a href="sell.html">Looking to Sell Your Items?</a>
-       </section>
-
-        <article>
-         <h2> Casio graphing calculator for sale</h2>
-         <img src="images/36rut9so.png"  alt="Casio graphing calculator" height="300" width="400">
-        <h3> Casio fx-83GT X Graphing Calculator</h3>
-         <p><strong>Price: PKR. 10,000</strong> . Electronics . Good condition . Used for 1 year</p>
-        <p>Works Flawlessly with all the features of a graphing calculator. Ideal for students in mathematics and engineering courses.</p>
-        <p> Case and batteries included. Available for pickup on campus or can be shipped at buyer's expense.</p>
-        </article>       
-
-        <article>
-         <h2> Used Textbooks for Sale</h2>
-         <img src="images/vpcui17n.png" alt="Used Textbooks" height="400" width="300">
-        <h3> HTML-5 textbook (Used)</h3>
-        <p><strong>Price: PKR. 2,000</strong> . Textbooks . Good condition . Used for 1 year</p>
-        <p>Great condition, only a few pages used. Perfect for students in computer science and web development courses.</p>
-        </article>
-   <section id="Latestprices">
-    <h2>Latest Prices</h2>
-    <p>Check out the average prices of used textbooks for this semester:</p>
-<table>
-  <caption>Average used-textbook prices this semester</caption>
-  
-  <thead>
-    <tr>
-      <th scope="col" style="text-align: left;">Course</th>
-      <th scope="col" style="text-align: center;">Book</th>
-      <th scope="col" style="text-align: right;">Avg. price (Rs)</th>
-    </tr>
-  </thead>
-  
-  <tbody>
-    <tr>
-      <td style="text-align: left;">CS201 Data Structures</td>
-      <td style="text-align: center;">Data Structures in C++</td>
-      <td style="text-align: right ;">1,800</td>
-    </tr>
-    <tr>
-      <td style="text-align: left;">MA101 Calculus</td>
-      <td style="text-align: center;">Thomas' Calculus</td>
-      <td style="text-align: right;">2,500</td>
-    </tr>
-  </tbody>
-
-</table>
-</section>
-
-
-</main>
-
-
-
-
-<footer>
-
-    <section id="Contactus">
-    <h2>Contact Us</h2>
-    <p>If you have any questions or need assistance, please reach out to us at <a href="mailto:contact@campusmart.edu">contact@campusmart.edu</a>.</p>
+  <main>
+    <section class="hero">
+      <h1>CampusMart - For students by a student</h1>
+      <p>
+        You can buy and sell items with other students on campus. Whether you're looking for
+        textbooks, electronics, or furniture, CampusMart is the place to find great deals.
+      </p>
+      <a href="sell.html" class="btn hero-btn">Looking to Sell Your Items?</a>
     </section>
-<p> copyright &copy; 2026 CampusMart. All rights reserved. <a href="privacy.html">Privacy Policy</a></p>
-<a href="mailto:help@campusmart.edu">For any help conatact us</a>
 
-</footer>
+    <section aria-labelledby="latest-heading" class="container">
+      <div class="toolbar">
+        <h2 id="latest-heading">Latest listings</h2>
+        <p class="saved-count">Saved: <span id="fav-count">0</span></p>
+      </div>
 
+      <div class="controls">
+        <div class="control-group">
+          <label for="search">Search listings</label>
+          <input id="search" type="search" placeholder="Try 'Casio' or 'Books'" />
+        </div>
+
+        <div class="control-group">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="All">All</option>
+            <option value="Books">Books</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Furniture">Furniture</option>
+            <option value="Stationery">Stationery</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="newest">Newest</option>
+            <option value="low-high">Price: low &rarr; high</option>
+            <option value="high-low">Price: high &rarr; low</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div class="listing-grid" id="listing-grid"></div>
+      <p id="saved-total" class="saved-total" aria-live="polite"></p>
+    </section>
+
+    <section id="Aboutus" class="container info-section">
+      <h2>About Us</h2>
+      <p>
+        CampusMart is a student-run platform that aims to facilitate the buying and selling of
+        items within the university community. Our mission is to create a safe and convenient
+        marketplace for students to connect and trade goods.
+      </p>
+    </section>
+
+    <section id="Latestprices" class="container info-section">
+      <h2>Latest Prices</h2>
+      <p>Check out the average prices of used textbooks for this semester:</p>
+      <table class="price-table">
+        <caption>Average used-textbook prices this semester</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="col-left">Course</th>
+            <th scope="col" class="col-center">Book</th>
+            <th scope="col" class="col-right">Avg. price (Rs)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-left">CS201 Data Structures</td>
+            <td class="col-center">Data Structures in C++</td>
+            <td class="col-right">1,800</td>
+          </tr>
+          <tr>
+            <td class="col-left">MA101 Calculus</td>
+            <td class="col-center">Thomas' Calculus</td>
+            <td class="col-right">2,500</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <section id="Contactus">
+      <h2>Contact Us</h2>
+      <p>
+        If you have any questions or need assistance, please reach out to us at
+        <a href="mailto:contact@campusmart.edu">contact@campusmart.edu</a>.
+      </p>
+    </section>
+    <p>
+      Copyright &copy; 2026 CampusMart. All rights reserved.
+      <a href="about.html">About CampusMart</a> |
+      <a href="mailto:help@campusmart.edu">For any help contact us</a>
+    </p>
+  </footer>
 
 </body>
 </html>
